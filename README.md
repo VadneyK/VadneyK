@@ -1,6 +1,6 @@
 # Kentaro Vadney (バドニー賢太郎)
 
-Broken sinner for this life, beloved by Jesus Christ.
+Broken sinner for this life, beloved by Jesus Christ forever.
 
 I'm Kentaro, a bivocational minister. Since 2024, when I made my salvation decision, I have served in college ministry,
 youth ministry and anything else needed in the church. I work in software engineering during the day and build open
@@ -36,7 +36,7 @@ B.A. Computer Science, UC Berkeley.
 
 ## 日本語
 
-この世では壊れた罪人、イエス・キリストに愛されている者。
+この世では壊れた罪人、イエス・キリストに永遠に愛されている者。
 
 賢太郎です。仕事を持ちながら仕える奉仕者です。2024年に救いの決心をしてから、大学生、中高生、そして教会で必要とされることなら何でも奉仕してきました。昼はソフトウェアエンジニアとして働き、この地上での時間でイエスさまの御国が広がることを願って、オープンソースの多言語ツールを作っています。
 
