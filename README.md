@@ -1,10 +1,16 @@
 # Kentaro Vadney (バドニー賢太郎)
 
-Software engineer. Head of Engineering at [Veru365](https://veru365.com) (Founding Engineer from March 2026, Head of
-Engineering since July 2026), where I build a multi-agent AI financial assistant and the agentic development system
-behind it. I also make free tools for students, small agent utilities, and things for the maker space.
+Broken sinner for this life, beloved by Jesus Christ.
 
-**Projects and work:** [vadneyk.github.io/portfolio](https://vadneyk.github.io/portfolio/) ·
+I'm Kentaro, a bivocational minister. Since 2024, when I made my salvation decision, I have served in college ministry,
+youth ministry and anything else needed in the church. I work in software engineering during the day and build open
+source, multilingual tools, in hopes of expanding the kingdom of Jesus with the time we have on this earth.
+
+During the day I am Head of Engineering at [Veru365](https://veru365.com) (Founding Engineer from March 2026, Head of
+Engineering since July 2026). The Bible tools are built with
+[Open Scripture Systems](https://open-scripture-systems.github.io/), a volunteer group on GitHub.
+
+**Ministry, tools and work:** [vadneyk.github.io/portfolio](https://vadneyk.github.io/portfolio/) ·
 [日本語](https://vadneyk.github.io/portfolio/ja/) · [LinkedIn](https://www.linkedin.com/in/kentarov)
 
 ## Free tools
