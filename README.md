@@ -4,7 +4,7 @@ Broken sinner for this life, beloved by Jesus Christ forever.
 
 I'm Kentaro, a bivocational minister. Since 2024, when I made my salvation decision, I have served in college ministry,
 youth ministry and anything else needed in the church. I work in software engineering during the day and build open
-source, multilingual tools, in hopes of expanding the kingdom of Jesus with the time we have on this earth.
+source, multilingual tools, in hopes of expanding the kingdom of Jesus.
 
 During the day I am Head of Engineering at [Veru365](https://veru365.com) (Founding Engineer from March 2026, Head of
 Engineering since July 2026). The Bible tools are built with
@@ -38,7 +38,7 @@ B.A. Computer Science, UC Berkeley.
 
 この世では壊れた罪人、イエス・キリストに永遠に愛されている者。
 
-賢太郎です。仕事を持ちながら仕える奉仕者です。2024年に救いの決心をしてから、大学生、中高生、そして教会で必要とされることなら何でも奉仕してきました。昼はソフトウェアエンジニアとして働き、この地上での時間でイエスさまの御国が広がることを願って、オープンソースの多言語ツールを作っています。
+賢太郎です。仕事を持ちながら仕える奉仕者です。2024年に救いの決心をしてから、大学生、中高生、そして教会で必要とされることなら何でも奉仕してきました。昼はソフトウェアエンジニアとして働き、イエスさまの御国が広がることを願って、オープンソースの多言語ツールを作っています。
 
 昼は [Veru365](https://veru365.com) でエンジニアリング責任者をしています（2026年3月から創業エンジニア、2026年7月からエンジニアリング責任者）。聖書ツールは、GitHub 上のボランティアのグループ
 [Open Scripture Systems](https://open-scripture-systems.github.io/) で作っています。Open Scripture Systems は、デジタルのソフトウェアと言語のミニストリーのグループです。キリストのからだが言葉の壁をこえてつながれるように、オープンソースのツールを作っています。
