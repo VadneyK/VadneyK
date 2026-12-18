@@ -1,51 +1,42 @@
-# Kentaro Vadney (バドニー賢太郎)
+# Kentaro Vadney
 
-Broken sinner for this life, beloved by Jesus Christ forever.
+Software engineer in the Bay Area. Head of Engineering at [Veru365](https://veru365.com), an AI assistant that
+wealth firms put in front of their clients for budgeting and planning. I work on LLM agents, evals and guardrails.
+B.A. Computer Science, UC Berkeley, 2023. English and Japanese.
 
-I'm Kentaro, a bivocational minister. Since 2024, when I made my salvation decision, I have served in college ministry,
-youth ministry and anything else needed in the church. I work in software engineering during the day and build open
-source, multilingual tools, in hopes of expanding the kingdom of Jesus.
+## Open source
 
-During the day I am Head of Engineering at [Veru365](https://veru365.com) (Founding Engineer from March 2026, Head of
-Engineering since July 2026). The Bible tools are built with
-[Open Scripture Systems](https://open-scripture-systems.github.io/), a digital software and language ministry group,
-building open source tools to equip the body of Christ to connect across language barriers. It is a volunteer group on
-GitHub, not a company.
+**[Open Scripture Systems](https://github.com/open-scripture-systems)** ([site](https://open-scripture-systems.github.io/)):
+a volunteer group on GitHub that builds open source language tools for reading Scripture across languages,
+Japanese first. Not a company.
 
-**Ministry, tools and work:** [vadneyk.github.io/portfolio](https://vadneyk.github.io/portfolio/) ·
-[日本語](#日本語) · [LinkedIn](https://www.linkedin.com/in/kentarov)
+| Project | What it is |
+|---|---|
+| [Gospelingo and Open Word](https://github.com/open-scripture-systems/gospelingo-and-open-word) | A language course, and Greek and Hebrew study tools built on open scholarly data. Beta and prototype. |
+| [chapter-and-verse](https://github.com/open-scripture-systems/chapter-and-verse) | An agent that writes study plans, and a verifier that checks every factual claim against a public-domain index. |
 
-## Free tools
+**Free tools of my own**
 
-| Tool | What it is | Source |
-|---|---|---|
-| [How to Find Internships](https://vadneyk.github.io/internships/) | A free, searchable guide to internships, paid youth programs, research, volunteering and job shadowing for teens ages 12 to 18, with work-permit rules. Open data, CC BY 4.0. | [internships](https://github.com/VadneyK/internships) |
-| [Student Job Kit](https://vadneyk.github.io/student-job-toolkit/) | A free job-search kit for college students and new grads that works with a free AI chat account. | [student-job-toolkit](https://github.com/VadneyK/student-job-toolkit) |
-| [chapter-and-verse](https://open-scripture-systems.github.io/chapter-and-verse/) | An agent that writes scripture study plans, and a verifier that checks every factual claim against a public-domain Bible index. | [chapter-and-verse](https://github.com/open-scripture-systems/chapter-and-verse) |
-| [Open Logos and Gospelingo](https://open-scripture-systems.github.io/) | Free Greek and Hebrew Bible study tools and a language course, Japanese first. Prototype and beta. | [gospelingo-and-open-logos](https://github.com/open-scripture-systems/gospelingo-and-open-logos) |
-| [The Way](https://open-scripture-systems.github.io/the-way/) | An open-source pixel art RPG that follows the disciples, played in the browser. | [the-way](https://github.com/open-scripture-systems/the-way) |
+| Tool | What it is |
+|---|---|
+| [How to Find Internships](https://vadneyk.github.io/internships/) ([source](https://github.com/VadneyK/internships)) | A free, searchable guide to internships and programs for teens ages 12 to 18, with work-permit rules. Open data, CC BY 4.0. |
+| [Student Job Kit](https://vadneyk.github.io/student-job-toolkit/) ([source](https://github.com/VadneyK/student-job-toolkit)) | A free job-search kit for college students and new grads that works with a free AI chat account. |
+| [cloud-coder](https://github.com/VadneyK/cloud-coder) | Queue coding tasks in YAML and run them through Claude Code, with an audit and fix loop. |
 
-## Agent tools
+**Pull requests to other open source language projects**
 
-- [cloud-coder](https://github.com/VadneyK/cloud-coder): queue tasks in YAML and run them through Claude Code, with an
-  audit and fix loop.
-- makerspace-3d (private): a Claude Code plugin for a maker space Bambu Lab X1 Carbon
-  printer.
+- [sillsdev/TheCombine](https://github.com/sillsdev/TheCombine/pulls?q=author%3AVadneyK): one merged, one open
+- [sillsdev/silnlp](https://github.com/sillsdev/silnlp/pull/1210), [genesis-ai-dev/codex-editor](https://github.com/genesis-ai-dev/codex-editor/pull/1193), [unfoldingWord/usfm-js](https://github.com/unfoldingWord/usfm-js/pull/109): open
+- [bcv-commons](https://github.com/bcv-commons): anaf, lashon, bibel-wiki, vocab: open
 
-B.A. Computer Science, UC Berkeley.
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/kentarov) · More about me: [vadneyk.github.io/portfolio](https://vadneyk.github.io/portfolio/)
 
 ## 日本語
 
-今は壊れた罪人。そして永遠にイエス・キリストに愛されている者。
+バドニー賢太郎です。ベイエリアのソフトウェアエンジニアです。[Veru365](https://veru365.com) でエンジニアリング責任者をしています（2026年3月から創業エンジニア、2026年7月からエンジニアリング責任者）。LLM のエージェント、評価、ガードレールを作っています。カリフォルニア大学バークレー校、コンピュータサイエンス学士（2023年）。
 
-賢太郎です。仕事を持ちながら仕える奉仕者です。2024年に救いの決心をしてから、大学生、中高生、そして教会で必要とされることなら何でも奉仕してきました。日中はソフトウェアエンジニアとして働き、イエスさまの御国が広がることを願って、オープンソースの多言語ツールを作っています。
+オープンソースでは、GitHub 上のボランティアのグループ [Open Scripture Systems](https://github.com/open-scripture-systems) で、言語をこえて聖書を読むためのオープンソースの言語ツールを作っています。日本語から始めました。
 
-仕事は [Veru365](https://veru365.com/) でエンジニアリング責任者をしています（2026年3月から創業エンジニア、2026年7月からエンジニアリング責任者）。聖書ツールは、GitHub 上のボランティアのグループ
-[Open Scripture Systems](https://open-scripture-systems.github.io/) で作っています。Open Scripture Systems は、デジタルのソフトウェアと言語のミニストリーのグループです。キリストのからだが言葉の壁をこえてつながれるように、オープンソースのツールを作っています。
-
-**奉仕、ツール、仕事：** [個人ページ（日本語）](https://vadneyk.github.io/portfolio/ja/) ·
-[日本語と聖書の欄](https://vadneyk.github.io/portfolio/ja/#translations) ·
-[ゴスペリンゴ](https://open-scripture-systems.github.io/learn/) ·
-[みんなのみことば](https://open-scripture-systems.github.io/workshop/)
-
-カリフォルニア大学バークレー校、コンピュータサイエンス学士。
+[LinkedIn](https://www.linkedin.com/in/kentarov) · [個人ページ（日本語）](https://vadneyk.github.io/portfolio/ja/)
